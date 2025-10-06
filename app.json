@@ -1,30 +1,25 @@
 {
   "expo": {
-    "name": "NeoNexusStudent",
-    "slug": "NeoNexusStudent",
-    "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "name": "NeoNexus Student",
+    "slug": "neonexus-student",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#6366F1"
     },
-    "ios": {
-      "supportsTablet": true
+    "icon": "./assets/icon.png",
+    "extra": {
+      "eas": {
+        "projectId": "cbf4ce7d-3789-458c-8f6d-f2def0724b9d"
+      }
     },
-    "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+    "runtimeVersion": {
+      "policy": "appVersion"
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "updates": {
+      "url": "https://u.expo.dev/cbf4ce7d-3789-458c-8f6d-f2def0724b9d"
+    },
+    "android": {},
+    "ios": {}
   }
 }
